@@ -93,6 +93,18 @@
   .pillar li{font-size:15px;padding:10px 0 10px 22px;border-top:1px solid rgba(246,243,238,.1);position:relative}
   .pillar li::before{content:"";position:absolute;left:0;top:19px;width:10px;height:2px;background:var(--accent-light)}
 
+  .pillar li b{display:block;font-weight:600;font-size:15px}
+  .pillar li small{display:block;font-size:14px;opacity:.7;margin-top:2px;line-height:1.5}
+  .cred{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(246,243,238,.16);border-bottom:1px solid rgba(246,243,238,.16);margin-bottom:44px}
+  .cred-item{padding:26px 24px 26px 0}
+  .cred-item + .cred-item{padding-left:24px;border-left:1px solid rgba(246,243,238,.16)}
+  .cred-item b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:21px;color:var(--accent-light);margin-bottom:6px;line-height:1.25}
+  .cred-item span{font-size:15px;opacity:.78}
+  @media(max-width:820px){.cred{grid-template-columns:1fr}.cred-item + .cred-item{padding-left:0;border-left:0;border-top:1px solid rgba(246,243,238,.16)}}
+  .pillar.wide{grid-column:1/-1}
+  .pillar.wide > p{max-width:640px}
+  .pillar.wide ul{display:grid;grid-template-columns:repeat(3,1fr);column-gap:32px}
+  @media(max-width:900px){.pillar.wide ul{grid-template-columns:1fr}}
   /* FLUXO */
   .flow-wrap{background:var(--paper-2)}
   .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
@@ -226,71 +238,77 @@
     <div class="wrap">
       <p class="eyebrow">Consultoria</p>
       <h2>Catálogo de serviços</h2>
-      <p class="intro">Do desenho do processo à operação do dia a dia: serviços para estruturar, acelerar e controlar a máquina de vendas e pré-vendas da sua empresa.</p>
+      <p class="intro">Experiência de quem fez na prática, não só no papel. Do desenho do processo à operação do dia a dia, ajudo empresas a estruturar, acelerar e controlar a máquina de vendas e pré-vendas.</p>
+
+      <div class="cred">
+        <div class="cred-item"><b>Do zero ao estado da arte</b><span>Montei uma área de pré-vendas do zero e a levei ao estado da arte, com processos, pessoas, ferramentas e governança.</span></div>
+        <div class="cred-item"><b>Contratos complexos e de longo prazo</b><span>Experiência em serviços complexos, contratos plurianuais e modelos de receita recorrente.</span></div>
+        <div class="cred-item"><b>Método replicável</b><span>O que funcionou em grandes concorrências, adaptado à realidade e ao porte da sua empresa.</span></div>
+      </div>
 
       <div class="pillars">
-        <div class="pillar">
+        <div class="pillar wide">
           <span class="num">01</span>
           <h3>Pré-vendas e propostas</h3>
-          <p>Uma área de pré-vendas organizada, que responde rápido e vence mais.</p>
+          <p>Uma área de pré-vendas que responde rápido, com qualidade constante, e vence mais, inclusive em serviços complexos e de longo prazo.</p>
           <ul>
-            <li>Estruturação de processos de pré-vendas</li>
-            <li>Desenvolvimento e gestão de bids complexos</li>
-            <li>Gestão do pipeline de propostas</li>
-            <li>Qualificação de leads: econômico-financeira e técnica de editais</li>
-            <li>Alocação dinâmica de recursos por competência e <i>load balance</i></li>
-            <li>Uso intenso de IA para acelerar propostas</li>
-            <li>Propostas padrão, técnica e comercial</li>
-            <li>Níveis de alçada de aprovação</li>
-            <li>Propostas em diversos formatos, incluindo HTML</li>
+            <li><b>Estruturação da área de pré-vendas</b><small>Do zero ou a partir do que já existe: papéis, processos, indicadores e rituais de gestão.</small></li>
+            <li><b>Qualificação de leads</b><small>Análise econômico-financeira do cliente e leitura técnica de editais para decidir cedo onde vale investir.</small></li>
+            <li><b>Bids complexos</b><small>Coordenação de propostas de grande porte, com múltiplas áreas, parceiros e prazos apertados.</small></li>
+            <li><b>Pipeline de propostas</b><small>Visão única de tudo o que está em elaboração: prazos, responsáveis, valores e riscos.</small></li>
+            <li><b>Alocação dinâmica de recursos</b><small>Distribuição do time por competência, com <i>load balance</i> para evitar gargalos e sobrecarga.</small></li>
+            <li><b>IA aplicada a propostas</b><small>Uso intenso de IA para pesquisar, redigir, revisar e acelerar a produção de propostas.</small></li>
+            <li><b>Propostas padrão</b><small>Modelos de proposta técnica e comercial que garantem consistência e reduzem o retrabalho.</small></li>
+            <li><b>Alçadas de aprovação</b><small>Níveis de aprovação por valor, margem e risco, com decisões rápidas e rastreáveis.</small></li>
+            <li><b>Propostas em diversos formatos</b><small>Documentos, apresentações e propostas interativas em HTML que se destacam na avaliação do cliente.</small></li>
           </ul>
         </div>
         <div class="pillar">
           <span class="num">02</span>
           <h3>Desenvolvimento de negócios</h3>
-          <p>Crescimento com as oportunidades certas e negociação experiente.</p>
+          <p>Crescimento com as oportunidades certas e negociação experiente, com foco em contratos de longo prazo e receita recorrente.</p>
           <ul>
-            <li>Desenvolvimento de negócios</li>
-            <li>Deal maker para projetos estratégicos e de grande porte</li>
-            <li>Gestão do pipeline de vendas</li>
+            <li><b>Desenvolvimento de negócios</b><small>Identificação de mercados, contas e ofertas com maior potencial de crescimento.</small></li>
+            <li><b>Deal maker</b><small>Condução de projetos estratégicos e de grande porte, da estruturação do deal ao fechamento.</small></li>
+            <li><b>Pipeline de vendas</b><small>Previsibilidade de receita, com estágios claros, critérios de avanço e forecast confiável.</small></li>
           </ul>
         </div>
         <div class="pillar">
           <span class="num">03</span>
           <h3>Gestão comercial e processos</h3>
-          <p>Visibilidade e controle de ponta a ponta sobre o ciclo comercial.</p>
+          <p>Visibilidade e controle de ponta a ponta sobre o ciclo comercial, com dados confiáveis para decidir.</p>
           <ul>
-            <li>Implementação de sistema de gestão e controle de vendas e pré-vendas</li>
-            <li>Gestão e controle do processo do lead ao contrato</li>
-            <li>Gestão de demandas</li>
+            <li><b>Sistema de gestão de vendas e pré-vendas</b><small>Implementação de ferramentas, fluxos e painéis que controlam todo o ciclo comercial.</small></li>
+            <li><b>Do lead ao contrato</b><small>Processo integrado entre marketing, vendas, pré-vendas, jurídico e entrega.</small></li>
+            <li><b>Gestão de demandas</b><small>Entrada, priorização e acompanhamento das solicitações que chegam à área.</small></li>
           </ul>
         </div>
         <div class="pillar">
           <span class="num">04</span>
           <h3>Pessoas e equipes</h3>
-          <p>Times bem dimensionados, bem alocados e engajados.</p>
+          <p>Times bem dimensionados, bem alocados e engajados, porque proposta boa é feita por gente boa.</p>
           <ul>
-            <li>Gestão de pessoas</li>
-            <li>Gestão de alocação de equipe</li>
+            <li><b>Gestão de pessoas</b><small>Estrutura de papéis, desenvolvimento de competências, metas e retenção de talentos.</small></li>
+            <li><b>Alocação de equipe</b><small>Planejamento de capacidade e alocação dos especialistas certos em cada oportunidade.</small></li>
           </ul>
         </div>
         <div class="pillar">
           <span class="num">05</span>
           <h3>Conhecimento e ativos</h3>
-          <p>A experiência da empresa organizada para ser reaproveitada em cada proposta.</p>
+          <p>A experiência da empresa organizada para ser reaproveitada em cada nova proposta.</p>
           <ul>
-            <li>Estruturação de repositório organizado, com cases e Atestados de Capacidade Técnica (ACTs)</li>
-            <li>Portal de gestão de cases com workflow de aprovação</li>
+            <li><b>Repositório organizado</b><small>Cases, Atestados de Capacidade Técnica (ACTs), currículos e conteúdos prontos para uso, fáceis de achar.</small></li>
+            <li><b>Portal de gestão de cases</b><small>Cadastro, revisão e publicação de cases com workflow de aprovação.</small></li>
           </ul>
         </div>
         <div class="pillar">
           <span class="num">06</span>
           <h3>Gestão de parcerias</h3>
-          <p>Parcerias estratégicas estruturadas, com regras claras e pipeline alinhado.</p>
+          <p>Parcerias estratégicas estruturadas, com regras claras e pipeline alinhado com cada parceiro.</p>
           <ul>
-            <li>Gestão de parcerias estratégicas</li>
-            <li>Definição de níveis de parceria</li>
-            <li>“Bater pipeline” com parceiros: conciliação periódica das oportunidades em conjunto</li>
+            <li><b>Parcerias estratégicas</b><small>Seleção, posicionamento e governança dos parceiros que ampliam a sua oferta.</small></li>
+            <li><b>Níveis de parceria</b><small>Critérios, benefícios e compromissos para cada nível de parceiro.</small></li>
+            <li><b>“Bater pipeline”</b><small>Conciliação periódica das oportunidades em conjunto com os parceiros, para agir em sintonia.</small></li>
           </ul>
         </div>
       </div>
