@@ -97,11 +97,13 @@
 
   .pillar li b{display:block;font-weight:600;font-size:15px}
   .pillar li small{display:block;font-size:14px;opacity:.7;margin-top:2px;line-height:1.5}
-  .cred{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(246,243,238,.16);border-bottom:1px solid rgba(246,243,238,.16);margin-bottom:44px}
+  .cred{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid rgba(246,243,238,.16);border-bottom:1px solid rgba(246,243,238,.16);margin-bottom:44px}
   .cred-item{padding:26px 24px 26px 0}
   .cred-item + .cred-item{padding-left:24px;border-left:1px solid rgba(246,243,238,.16)}
   .cred-item b{display:block;font-family:Fraunces,serif;font-weight:400;font-size:21px;color:var(--accent-light);margin-bottom:6px;line-height:1.25}
   .cred-item span{font-size:15px;opacity:.78}
+  .cred-item.full{grid-column:1/-1;padding-left:0;border-left:0;border-top:1px solid rgba(246,243,238,.16)}
+  .cred-item.full span{display:block;max-width:900px}
   @media(max-width:820px){.cred{grid-template-columns:1fr}.cred-item + .cred-item{padding-left:0;border-left:0;border-top:1px solid rgba(246,243,238,.16)}}
   .pillar.wide{grid-column:1/-1}
   .pillar.wide > p{max-width:640px}
@@ -223,7 +225,7 @@
         <div>
           <h3 class="sub">Formação</h3>
           <ul class="list">
-            <li>MBA em IA Aplicada a Negócios (em andamento) <span>Saint Paul</span></li>
+            <li>MBA em IA Aplicada a Negócios (2026-2027) <span>Saint Paul</span></li>
             <li>Executive Leadership Program <span>HEC Paris</span></li>
             <li>Pós em Administração <span>FGV</span></li>
             <li>Engenharia Elétrica <span>UNICAMP</span></li>
@@ -250,8 +252,8 @@
 
       <div class="cred">
         <div class="cred-item"><b>Do zero ao estado da arte</b><span>Experiência em construir uma área de pré-vendas do zero e levá-la ao estado da arte, com processos, pessoas, ferramentas e governança.</span></div>
-        <div class="cred-item"><b>Da primeira reunião ao hand over</b><span>Liderança no ciclo de desenvolvimento de negócio desde a primeira reunião até o hand over para a operação, passando por entendimento da demanda, desenho de solução, elaboração de proposta, construção do business case (P&amp;L), alinhamentos e aprovações internos (áreas financeira e de negócio, e áreas de suporte como RH, Compras, Parcerias, Jurídico, Segurança da Informação e Facilities), apresentação da solução para o cliente, negociação e fechamento de contrato.</span></div>
         <div class="cred-item"><b>Método replicável</b><span>O que funcionou em grandes concorrências, adaptado à realidade e ao porte da sua empresa.</span></div>
+        <div class="cred-item full"><b>Da primeira reunião ao hand over</b><span>Liderança no ciclo de desenvolvimento de negócio desde a primeira reunião até o hand over para a operação, passando por entendimento da demanda, desenho de solução, elaboração de proposta, construção do business case (P&amp;L), alinhamentos e aprovações internos (áreas financeira e de negócio, e áreas de suporte como RH, Compras, Parcerias, Jurídico, Segurança da Informação e Facilities), apresentação da solução para o cliente, negociação e fechamento de contrato.</span></div>
       </div>
 
       <div class="pillars">
