@@ -124,6 +124,7 @@
     .prof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:start}
     .prof .txt p{color:var(--ink-soft);margin-bottom:16px}
     .prof .txt p:first-child{font-size:19px;color:var(--ink)}
+    .prof .txt strong{color:var(--ink);font-weight:600}
     .comp{display:grid;gap:16px}
     .comp div{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px 26px}
     .comp div.core{background:var(--ink);color:var(--paper);border-color:var(--ink)}
@@ -141,11 +142,11 @@
       <h2>Transformo pré-vendas em uma máquina de ganhar contratos</h2>
       <div class="prof">
         <div class="txt">
-          <p>Executivo comercial de serviços de TI, especializado em vendas consultivas complexas: da qualificação da oportunidade à assinatura de contratos de longo prazo.</p>
-          <p>Tenho experiência em estruturar negócios diferenciados para contratos de longo prazo, com vantagens mútuas para o cliente e para a consultoria: inovação, eficiência operacional e ganhos concretos para o negócio dos dois lados.</p>
-          <p>Em 2019, criei a área corporativa de pré-vendas da Atos e a levei do zero ao estado da arte: processo único, ferramentas, playbooks, contratação de profissionais estratégicos, formação e reskilling do time. O modelo nasceu em aplicações e se expandiu para todo o portfólio, incluindo oportunidades de cloud, infraestrutura, cibersegurança e IT services em geral, além de soluções de negócio (ERP, IA e dados).</p>
-          <p>Nos negócios mais estratégicos, assumo pessoalmente a liderança do bid e de toda a equipe envolvida, atuando como deal maker. Essa atuação abrange o desenho estratégico da solução, o pricing e a elaboração da proposta, além do suporte à negociação e ao fechamento do negócio. Para vencer, combino leitura de mercado, gestão de relacionamento com o cliente, parceiros de tecnologia e inteligência artificial.</p>
-          <p>Combino visão estratégica com perfil hands-on: além de liderar, desenho e implanto as ferramentas e os processos que fazem a área funcionar.</p>
+          <p><strong>Executivo comercial de serviços de TI</strong>, especializado em <strong>vendas consultivas complexas</strong>: da qualificação da oportunidade à assinatura de <strong>contratos de longo prazo</strong>.</p>
+          <p>Tenho experiência em estruturar <strong>negócios diferenciados para contratos de longo prazo</strong>, com <strong>vantagens mútuas</strong> para o cliente e para a consultoria: <strong>inovação, eficiência operacional e ganhos concretos</strong> para o negócio dos dois lados.</p>
+          <p>Em 2019, <strong>criei a área corporativa de pré-vendas da Atos</strong> e a levei <strong>do zero ao estado da arte</strong>: processo único, ferramentas, playbooks, contratação de profissionais estratégicos, formação e reskilling do time. O modelo nasceu em aplicações e se expandiu para <strong>todo o portfólio</strong>, incluindo oportunidades de cloud, infraestrutura, cibersegurança e IT services em geral, além de soluções de negócio (ERP, IA e dados).</p>
+          <p>Nos negócios mais estratégicos, assumo pessoalmente a <strong>liderança do bid</strong> e de toda a equipe envolvida, atuando como <strong>deal maker</strong>. Essa atuação abrange o <strong>desenho estratégico da solução</strong>, o <strong>pricing</strong> e a <strong>elaboração da proposta</strong>, além do suporte à negociação e ao fechamento do negócio. Para vencer, combino leitura de mercado, gestão de relacionamento com o cliente, parceiros de tecnologia e inteligência artificial.</p>
+          <p>Combino <strong>visão estratégica</strong> com <strong>perfil hands-on</strong>: além de liderar, desenho e implanto as ferramentas e os processos que fazem a área funcionar.</p>
           <div class="tags">
             <span>Pre-Sales Director</span><span>Bid Management</span><span>Solutions</span><span>Business Development</span><span>Deal Making</span><span>AMS</span><span>SAP</span><span>Cloud</span><span>Dados</span><span>End User Support</span><span>Cibersegurança</span><span>IA aplicada a vendas</span><span>IA embarcada na solução</span><span>Parcerias estratégicas</span><span>Hyperscalers</span>
           </div>
@@ -182,11 +183,12 @@
     .mods{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
     .mods li{font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid rgba(224,154,100,.45);background:rgba(181,101,43,.14)}
     .clients{margin-top:44px;border-top:1px solid rgba(246,243,238,.16);padding-top:28px}
-    .clients ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px}
+    .clients ul{list-style:none;columns:2;column-gap:32px}
+    .clients ul li{break-inside:avoid;margin-bottom:14px}
     .clients li{position:relative;padding-left:22px;font-size:15px}
     .clients li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--accent-light)}
     .clients li b{font-weight:600}
-    @media(max-width:820px){.area-grid,.clients ul{grid-template-columns:1fr;gap:36px}.clients ul{gap:12px}}
+    @media(max-width:820px){.area-grid{grid-template-columns:1fr;gap:36px}.clients ul{columns:1}}
   </style>
   <section id="area" class="area">
     <div class="wrap">
@@ -217,7 +219,7 @@
       <div class="clients">
         <h3>Alguns contratos conquistados com esse modelo</h3>
         <ul>
-          <li><b>Caixa Econômica Federal</b> · serviços de cloud em parceria com o Google, contrato plurianual multimilionário</li>
+          <li><b>Caixa Econômica Federal</b> · serviços de cloud com foco em dados, em parceria com o Google, contrato plurianual multimilionário</li>
           <li><b>IMA e PRODAM</b> · contratos de cloud em parceria com o Google</li>
           <li><b>Grupo automotivo alemão</b> · AMS com mais de 200 aplicações não SAP gerenciadas</li>
           <li><b>Empresa de infraestrutura de mobilidade (concessionária)</b> · contratos de AMS e de IMS (infraestrutura e end user support)</li>
