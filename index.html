@@ -135,9 +135,18 @@
   <!-- PERFIL -->
   <style>
     .prof{display:block}
-    .prof .txt{columns:2;column-gap:56px}
-    .prof .txt p{break-inside:avoid}
-    @media(max-width:820px){.prof .txt{columns:1}}
+    .plead{font-size:clamp(19px,2.2vw,23px);line-height:1.5;color:var(--ink-soft);max-width:900px;margin-bottom:34px}
+    .plead strong{color:var(--ink);font-weight:600}
+    .ptiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+    .pt{padding:26px 26px 26px 0;border-bottom:1px solid var(--line)}
+    .pt:not(:nth-child(3n+1)){padding-left:26px;border-left:1px solid var(--line)}
+    .pi{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:rgba(181,101,43,.12);margin-bottom:14px}
+    .pi svg{width:22px;height:22px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .pt h4{font-family:Fraunces,serif;font-weight:400;font-size:21px;line-height:1.2;margin-bottom:6px}
+    .pt p{font-size:15px;color:var(--ink-soft);line-height:1.55}
+    .pt p b{color:var(--ink);font-weight:600}
+    @media(max-width:900px){.ptiles{grid-template-columns:repeat(2,minmax(0,1fr))}.pt:not(:nth-child(3n+1)){padding-left:0;border-left:0}.pt:nth-child(2n){padding-left:22px;border-left:1px solid var(--line)}}
+    @media(max-width:560px){.ptiles{grid-template-columns:1fr}.pt:nth-child(2n){padding-left:0;border-left:0}.pt{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:14px;padding:18px 0}.pi{grid-row:span 2;margin:0}.pt h4{font-size:19px}}
     .prof .txt p{color:var(--ink-soft);margin-bottom:16px}
     .prof .txt p:first-child{font-size:19px;color:var(--ink)}
     .prof .txt strong{color:var(--ink);font-weight:600}
@@ -159,11 +168,8 @@
       <h2>Transformo oportunidades em contratos operando uma máquina que conecta estratégia comercial, mobilização interna e entrega</h2>
       <div class="prof">
         <div class="txt">
-          <p><strong>Executivo comercial de serviços de TI</strong>, especializado em <strong>vendas consultivas complexas</strong>: da qualificação da oportunidade à assinatura de <strong>contratos de longo prazo</strong>.</p>
-          <p>Tenho experiência em estruturar <strong>negócios diferenciados para contratos de longo prazo</strong>, com <strong>vantagens mútuas</strong> para o cliente e para a consultoria: <strong>inovação, eficiência operacional e ganhos concretos</strong> para o negócio dos dois lados.</p>
-          <p>Em 2019, <strong>criei a área corporativa de pré-vendas da Atos</strong> e a levei <strong>do zero ao estado da arte</strong>: processo único, ferramentas, playbooks, contratação de profissionais estratégicos, formação e reskilling do time. O modelo nasceu em aplicações e se expandiu para <strong>todo o portfólio</strong>, incluindo oportunidades de cloud, infraestrutura, cibersegurança e IT services em geral, além de soluções de negócio (ERP, IA e dados).</p>
-          <p>Nos <strong>negócios estratégicos</strong>, assumo pessoalmente a <strong>liderança do bid</strong> e de toda a equipe envolvida, atuando como <strong>deal maker</strong>. Essa atuação abrange o <strong>desenho estratégico da solução</strong>, o <strong>pricing</strong> e a <strong>elaboração da proposta</strong>, além do suporte à negociação e ao fechamento do negócio. Para vencer, combino leitura de mercado, gestão de relacionamento com o cliente, parceiros de tecnologia e inteligência artificial. Tenho experiência em <strong>bids regionais e globais</strong>, atuando com times das <strong>Américas, Europa e Ásia</strong>.</p>
-          <p>Combino <strong>visão estratégica</strong> com <strong>perfil hands-on</strong>: além de liderar, desenho e implanto as ferramentas e os processos que fazem a área funcionar. Tudo isso guiado por uma mentalidade <strong>"AI first"</strong>, que permeia todas as minhas ações, da proposta à solução entregue.</p>
+          <p class="plead"><strong>Executivo comercial de serviços de TI</strong>, especializado em <strong>vendas consultivas complexas</strong>: da qualificação da oportunidade à assinatura de <strong>contratos de longo prazo</strong>.</p>
+          <div class="ptiles"><div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h4>Do zero ao estado da arte</h4><p>Criei em 2019 a <b>área corporativa de pré-vendas da Atos</b>: processo único, ferramentas, playbooks, contratação, formação e reskilling.</p></div><div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v12H3zM8 7V4h8v3M3 12h18"/></svg></span><h4>Todo o portfólio</h4><p>Aplicações, cloud, infraestrutura, cibersegurança, IT services e <b>soluções de negócio</b> (ERP, IA e dados).</p></div><div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12l3 3 5-6M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg></span><h4>Deal maker</h4><p>Lidero o bid e a equipe nos <b>negócios estratégicos</b>: solução, pricing, proposta, suporte à negociação e fechamento.</p></div><div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg></span><h4>Bids regionais e globais</h4><p>Atuação com times das <b>Américas, Europa e Ásia</b>.</p></div><div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6M4 6v12"/></svg></span><h4>Longo prazo, ganho mútuo</h4><p>Negócios diferenciados com <b>inovação, eficiência operacional</b> e ganhos para cliente e consultoria.</p></div><div class="pt"><span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg></span><h4>Hands-on e AI first</h4><p>Desenho e implanto ferramentas e processos, com <b>IA da proposta à solução entregue</b>.</p></div></div>
         </div>
         <div class="comp">
           <div class="core"><small>Especialidade principal</small><b>Pré-vendas, soluções e bid management</b><p>Estruturação e liderança de áreas de pré-vendas, bids complexos, estratégia de preço e governança de propostas.</p></div>
